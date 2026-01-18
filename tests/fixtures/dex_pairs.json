@@ -1,0 +1,1 @@
+{"pairs": [{"pairId": "abc123", "url": "https://dexscreener.com/solana/abc123", "baseToken": {"address": "MintAddr11111111111111111111111", "symbol": "TEST"}, "liquidity": {"usd": 120000}, "txns": {"m5": {"volume": 25000, "buys": 60, "sells": 40}, "m15": {"volume": 80000, "buys": 150, "sells": 120}}, "fdv": 1500000, "marketCap": 1200000, "pairCreatedAt": 1700000000000}]}

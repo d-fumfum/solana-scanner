@@ -1,0 +1,19 @@
+version: "3.8"
+services:
+  scanner:
+    build: .
+    environment:
+      - MOCK_MODE=${MOCK_MODE:-false}
+      - DEXSCREENER_BASE=${DEXSCREENER_BASE}
+      - JUPITER_QUOTE=${JUPITER_QUOTE}
+      - HELIUS_RPC=${HELIUS_RPC}
+      - BIRDEYE_HOLDERS=${BIRDEYE_HOLDERS}
+      - BIRDEYE_API_KEY=${BIRDEYE_API_KEY}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID}
+      - BASE_IN_TOKEN_MINT=${BASE_IN_TOKEN_MINT}
+      - POLL_INTERVAL_SEC=${POLL_INTERVAL_SEC:-15}
+      - MAX_ALERTS=${MAX_ALERTS:-12}
+    volumes:
+      - .:/app
+    restart: unless-stopped

@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+*.csv
+state.json
+immutable_cache.json
+metrics.json
+.vscode/
+.idea/
+dist/
+build/
+*.egg-info/

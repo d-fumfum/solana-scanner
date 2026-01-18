@@ -1,0 +1,5 @@
+aiohttp==3.9.5
+tenacity==8.2.3
+python-dotenv==1.0.1
+rich==13.7.1
+ujson==5.10.0
